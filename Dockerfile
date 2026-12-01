@@ -8,7 +8,7 @@
 # # to modify the read-only runtime filesystem.
 # ENTRYPOINT ["npm", "run", "start:prod"]
 
-FROM evoapicloud/evolution-api:v2.3.8
+FROM evoapicloud/evolution-api:v2.3.7
 
 RUN npx prisma generate --schema ./prisma/postgresql-schema.prisma \
   && ln -s /tmp/evolution/instances /evolution/instances
